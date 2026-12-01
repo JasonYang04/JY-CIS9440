@@ -32,4 +32,3 @@ dim_request_details AS (
 )
 
 SELECT * FROM dim_request_details
-

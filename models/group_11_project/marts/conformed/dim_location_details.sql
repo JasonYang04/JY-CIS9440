@@ -1,6 +1,5 @@
 -- Conformed location dimension shared by fact_inspections and fact_311_service_requests
 -- Grain: one row per distinct borough + 5-digit postcode found in either source
--- Building-level fields (BBL, lat/long, street address) stay out of this table per Milestone 2 feedback
 --
 -- Both staging models output `zip`, and the 311 one keeps ZIP+4 values ('10001-1234',
 -- '100011234') and 'Anonymous'. REGEXP_EXTRACT keeps the first 5 digits and returns NULL
